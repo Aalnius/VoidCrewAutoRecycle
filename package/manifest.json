@@ -1,0 +1,10 @@
+{
+  "name": "AutoRecycleTiers",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Aalnius/VoidCrewAutoRecycle",
+  "description": "Adds an Auto Recycle page to the fabricator (same level 2 unlock) to pick what gets recycled automatically, with defaults set in Void Manager's menu.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "NihilityShift-VoidManager-1.2.11"
+  ]
+}
